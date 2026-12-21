@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Augusto Silva | Infraestrutura, VoIP & Automação</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 720px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.55rem 1.1rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0f172a;
+      border-color: var(--accent);
+    }
+
+    section {
+      margin-bottom: 2.75rem;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      margin-bottom: 1.1rem;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 1.2rem;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.5rem;
+      color: var(--accent);
+    }
+
+    .card p, .card li {
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .card ul {
+      padding-left: 1.1rem;
+      margin-top: 0.4rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.75rem;
+    }
+
+    .tag {
+      font-size: 0.8rem;
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid var(--border);
+      color: #e2e8f0;
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+    }
+
+    .timeline-item {
+      border-left: 2px solid var(--border);
+      padding-left: 1.25rem;
+      margin-bottom: 1.25rem;
+      position: relative;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -6px;
+      top: 6px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .timeline-date {
+      font-size: 0.82rem;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Rio de Janeiro, RJ • 15+ anos de experiência em TI</span>
+      <h1>Luiz Augusto Correia da Silva</h1>
+      <p class="subtitle">
+        Especialista em Comunicações Unificadas (VoIP), Infraestrutura de Redes, Cloud & Segurança da Informação e Automação Inteligente com IA.
+      </p>
+      <div class="contact-links">
+        <!-- Substitua pelos seus links reais -->
+        <a class="btn btn-primary" href="mailto:seu-email@exemplo.com">Entrar em contato</a>
+        <a class="btn" href="https://www.linkedin.com/in/SEU-LINKEDIN" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/SEU-USUARIO" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Certificações & Formação</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Telefonia & Comunicações Unificadas</h3>
+          <ul>
+            <li><strong>3CX Certified Engineer V20</strong> (Basic, Intermediate e Advanced)</li>
+            <li><strong>Yeastar Certified Technician (YSCT)</strong></li>
+            <li><strong>Yeastar Certified Cloud Associate (YCCA)</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Segurança, Cloud & Redes</h3>
+          <ul>
+            <li><strong>Fortinet NSE 1, NSE 2 e NSE 3</strong></li>
+            <li><strong>Microsoft Intune Fundamentals</strong></li>
+            <li><strong>Cisco NetAcad</strong> — Intro to Cybersecurity & Network Security</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Formação Acadêmica</h3>
+          <ul>
+            <li><strong>Análise e Desenvolvimento de Sistemas (foco em DevOps)</strong> — Anhanguera Educacional (previsão: Abril/2027)</li>
+            <li>Estudos contínuos para certificação <strong>Cisco CCNA (200-301)</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Competências Técnicas</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>VoIP & Telecom Enterprise</h3>
+          <div class="tags">
+            <span class="tag">3CX (V18 / V20)</span>
+            <span class="tag">Call Flow Designer</span>
+            <span class="tag">Debian SBC</span>
+            <span class="tag">Yeastar P & S-Series</span>
+            <span class="tag">Khomp (KAP 302/320)</span>
+            <span class="tag">Intelbras VoIP / Acesso</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Redes, Segurança & Monitoramento</h3>
+          <div class="tags">
+            <span class="tag">FortiGate</span>
+            <span class="tag">MikroTik</span>
+            <span class="tag">Ubiquiti UniFi</span>
+            <span class="tag">OpenVPN</span>
+            <span class="tag">Wazuh SIEM</span>
+            <span class="tag">Zabbix</span>
+            <span class="tag">Wireshark / Nmap</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Sistemas, Cloud & Containers</h3>
+          <div class="tags">
+            <span class="tag">Debian 12</span>
+            <span class="tag">Windows Server</span>
+            <span class="tag">Active Directory</span>
+            <span class="tag">Microsoft Azure</span>
+            <span class="tag">Hyper-V</span>
+            <span class="tag">Docker</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Automação, IA & Desenvolvimento</h3>
+          <div class="tags">
+            <span class="tag">Python (Playwright)</span>
+            <span class="tag">Node.js / Express</span>
+            <span class="tag">React / Tailwind CSS</span>
+            <span class="tag">n8n</span>
+            <span class="tag">Make</span>
+            <span class="tag">Blip</span>
+            <span class="tag">ManyChat</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projetos & Entregas de Destaque</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Telefonia Enterprise (Club Med & Colégios Salta)</h3>
+          <p>Liderança técnica em implantações ponta a ponta de telefonia IP 3CX para redes de resorts (Trancoso, Rio das Pedras e Lake Paradise) e instituições de ensino.</p>
+        </div>
+        <div class="card">
+          <h3>Contato Inteligente & IA (Blip / Make / n8n)</h3>
+          <p>Construção e refinamento de agentes conversacionais (como o assistente MIA na Múltipla TI) e fluxos de triagem automática via WhatsApp para clínicas e empresas.</p>
+        </div>
+        <div class="card">
+          <h3>Dashboard de Gestão 3CX</h3>
+          <p>Desenvolvimento de painel web (Node.js, Express, HTML5/React) com isolamento de credenciais via <code>.env</code> para automatizar logins e administração de instâncias 3CX.</p>
+        </div>
+        <div class="card">
+          <h3>Laboratório de Segurança (FortiGate 60D)</h3>
+          <p>Ambiente prático de rotas estáticas, políticas de firewall, monitoramento e resolução de conflitos de sub-rede WAN/LAN integrado a ferramentas de segurança.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Trajetória Profissional</h2>
+      <div class="timeline-item">
+        <div class="timeline-date">2020 – Atual • Múltipla TI</div>
+        <h3>Especialista em Comunicações Unificadas, Infraestrutura & Automação</h3>
+        <p style="color: var(--muted); font-size: 0.94rem;">
+          Atuação técnica avançada em 3CX, VoIP, infraestrutura cloud/on-premise, estabilidade de ambientes críticos e otimização de fluxos operacionais com automação.
+        </p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2010 – 2020 • Múltipla TI</div>
+        <h3>Suporte Técnico, Microsoft & Servidores de Backup</h3>
+        <p style="color: var(--muted); font-size: 0.94rem;">
+          Evolução de Suporte de Campo (2010–2013) para Analista Microsoft e Administrador de Backup (2013–2015) e Analista de Suporte (2015–2020).
+        </p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">2011 – 2013 • Affero</div>
+        <h3>Técnico de Suporte Júnior</h3>
+        <p style="color: var(--muted); font-size: 0.94rem;">
+          Administração de Windows 7, Active Directory (Windows Server 2003/2008), contas Exchange e servidores de impressão.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Luiz Augusto Correia da Silva • Hospedado via GitHub Pages</p>
+    </footer>
+  </div>
+</body>
+</html>
