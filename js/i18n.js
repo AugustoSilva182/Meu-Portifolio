@@ -133,7 +133,7 @@
       'terminal.closeAria': 'Fechar terminal interativo',
       'terminal.welcome': 'Bem-vindo ao terminal interativo de Augusto Silva. Digite "help" para explorar comandos.',
 
-      'toast.emailCopied': 'E-mail copiado: contatoacs@gmail.com',
+      'toast.emailCopied': 'E-mail copiado: contatolacds@gmail.com',
       'toast.emailCopyError': 'Não foi possível copiar o e-mail automaticamente.',
       'toast.messageCopied': 'Mensagem copiada para a área de transferência.',
       'toast.themeDark': 'Tema escuro ativado.',
@@ -274,7 +274,7 @@
       'terminal.closeAria': 'Close interactive terminal',
       'terminal.welcome': "Welcome to Augusto Silva's interactive terminal. Type \"help\" to explore commands.",
 
-      'toast.emailCopied': 'Email copied: contatoacs@gmail.com',
+      'toast.emailCopied': 'Email copied: contatolacds@gmail.com',
       'toast.emailCopyError': 'Could not copy email automatically.',
       'toast.messageCopied': 'Message copied to clipboard.',
       'toast.themeDark': 'Dark theme enabled.',

@@ -899,7 +899,7 @@
         case 'contato':
         case 'contact':
           appendLines([
-            (isEn ? 'Email:    ' : 'E-mail:   ') + 'contatoacs@gmail.com',
+            (isEn ? 'Email:    ' : 'E-mail:   ') + 'contatolacds@gmail.com',
             'LinkedIn: https://www.linkedin.com/in/augusto-silva-95628145',
             'GitHub:   https://github.com/AugustoSilva182'
           ]);

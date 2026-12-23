@@ -26,7 +26,7 @@
     {
       // Cole aqui a URL do Webhook do n8n, Web3Forms ou Formspree:
       contactEndpoint: '',
-      email: 'contatoacs@gmail.com'
+      email: 'contatolacds@gmail.com'
     },
     Portfolio.config || {}
   );
@@ -392,7 +392,7 @@
       ).trim();
 
       var targetEmail =
-        (Portfolio.config && Portfolio.config.email) || 'contatoacs@gmail.com';
+        (Portfolio.config && Portfolio.config.email) || 'contatolacds@gmail.com';
       var formattedText = formatMessageText(payload);
       var mailtoUrl = buildMailtoUrl(targetEmail, payload);
 

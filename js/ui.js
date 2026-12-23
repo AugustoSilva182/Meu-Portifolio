@@ -725,7 +725,7 @@
       if (!copyBtn) {
         return;
       }
-      var email = copyBtn.getAttribute('data-copy-email') || 'contatoacs@gmail.com';
+      var email = copyBtn.getAttribute('data-copy-email') || 'contatolacds@gmail.com';
       copyToClipboard(email).then(
         function () {
           showToast(
