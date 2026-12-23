@@ -1,0 +1,288 @@
+/* ==========================================================================
+   Portfólio Augusto Silva — Estilos de Impressão / Exportar CV (A4)
+   ========================================================================== */
+
+@page {
+  size: A4;
+  margin: 14mm;
+}
+
+@media print {
+  *,
+  *::before,
+  *::after {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #0f172a !important;
+    font-size: 9.8pt;
+    line-height: 1.42;
+    min-height: auto;
+    overflow: visible !important;
+  }
+
+  /* Elementos interativos / decorativos ocultos no papel */
+  #reading-progress,
+  #navbar,
+  #mobile-menu,
+  #network-canvas,
+  .skip-link,
+  .contact-links,
+  .filter-bar,
+  .filter-empty,
+  .project-details-btn,
+  #repositorios,
+  #contato,
+  dialog,
+  .toast-region,
+  .typing-cursor,
+  #typing-text {
+    display: none !important;
+  }
+
+  /* Container compacto */
+  .container {
+    max-width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+  /* Cabeçalho / Hero limpo */
+  .hero {
+    background: #ffffff !important;
+    padding: 0 0 10pt !important;
+    margin-bottom: 12pt !important;
+    border-bottom: 1.5pt solid #0f172a !important;
+    overflow: visible !important;
+  }
+
+  .badge {
+    background: #f1f5f9 !important;
+    color: #0369a1 !important;
+    border: 0.75pt solid #cbd5e1 !important;
+    font-size: 7.5pt;
+    padding: 2pt 7pt;
+    margin-bottom: 6pt;
+  }
+
+  .hero h1 {
+    color: #0f172a !important;
+    font-size: 20pt !important;
+    line-height: 1.15;
+    margin-bottom: 4pt;
+  }
+
+  .subtitle {
+    color: #334155 !important;
+    font-size: 10pt !important;
+    min-height: 0 !important;
+    max-width: 100%;
+  }
+
+  /* Exibe o texto completo do subtítulo que estava em .sr-only */
+  .hero .sr-only {
+    position: static !important;
+    width: auto !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    clip: auto !important;
+    clip-path: none !important;
+    white-space: normal !important;
+  }
+
+  /* Exibe dados de contato diretos para CV impresso */
+  .print-contact-info {
+    display: block !important;
+    margin-top: 7pt;
+    font-size: 8.5pt;
+    color: #334155 !important;
+    line-height: 1.45;
+  }
+
+  .print-contact-info a {
+    color: #0369a1 !important;
+    text-decoration: none;
+  }
+
+  /* Conteúdo principal */
+  main {
+    padding: 0 !important;
+  }
+
+  section {
+    margin-bottom: 12pt !important;
+  }
+
+  h2 {
+    color: #0f172a !important;
+    font-size: 12pt !important;
+    margin-bottom: 7pt !important;
+    padding-bottom: 2.5pt;
+    border-bottom: 0.75pt solid #cbd5e1;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  h2::before {
+    background: #0369a1 !important;
+    height: 10pt;
+    width: 3pt;
+  }
+
+  h2 svg {
+    color: #0369a1 !important;
+    width: 13pt;
+    height: 13pt;
+  }
+
+  h3 {
+    color: #0369a1 !important;
+    font-size: 9.8pt !important;
+    margin-bottom: 2.5pt !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  /* Força visibilidade de todos os itens (reveal e filtros) */
+  .reveal,
+  html.js-reveal-ready .reveal,
+  html.js-reveal-ready .reveal:not(.is-visible) {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .is-hidden-filter {
+    display: block !important;
+  }
+
+  /* Grid e Cards otimizados para A4 */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8pt;
+  }
+
+  .card {
+    background: #ffffff !important;
+    border: 0.75pt solid #cbd5e1 !important;
+    border-radius: 5pt;
+    padding: 8pt 9pt !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .card-icon {
+    display: none !important;
+  }
+
+  .card-header {
+    margin-bottom: 3pt;
+  }
+
+  .card p,
+  .card li {
+    color: #334155 !important;
+    font-size: 8.8pt !important;
+    line-height: 1.38;
+  }
+
+  .card strong {
+    color: #0f172a !important;
+  }
+
+  .card ul {
+    margin-top: 3pt;
+    padding-left: 12pt;
+    gap: 2pt;
+  }
+
+  .project-card {
+    gap: 0 !important;
+  }
+
+  .tags {
+    gap: 3pt;
+    margin-top: 5pt;
+  }
+
+  .tag {
+    background: #f1f5f9 !important;
+    color: #0f172a !important;
+    border: 0.5pt solid #cbd5e1 !important;
+    font-size: 7.3pt !important;
+    padding: 1.5pt 4.5pt;
+    border-radius: 3pt;
+  }
+
+  code {
+    background: #f1f5f9 !important;
+    color: #0f172a !important;
+    border: 0.5pt solid #cbd5e1 !important;
+    font-size: 8pt;
+  }
+
+  /* Timeline compacta */
+  .timeline {
+    gap: 7pt;
+    padding-left: 2pt;
+  }
+
+  .timeline-item {
+    border-left: 1.5pt solid #cbd5e1 !important;
+    padding: 0 0 2pt 10pt !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .timeline-item::before {
+    background: #0369a1 !important;
+    border: 1pt solid #ffffff !important;
+    width: 7pt;
+    height: 7pt;
+    left: -4.25pt;
+    top: 3pt;
+  }
+
+  .timeline-date {
+    color: #0369a1 !important;
+    font-size: 8pt !important;
+    margin-bottom: 1pt;
+  }
+
+  .timeline-item h3 {
+    color: #0f172a !important;
+    font-size: 9.6pt !important;
+    margin-bottom: 1.5pt;
+  }
+
+  .timeline-item p {
+    color: #334155 !important;
+    font-size: 8.8pt !important;
+    line-height: 1.38;
+  }
+
+  /* Rodapé discreto */
+  footer,
+  .site-footer {
+    border-top: 0.75pt solid #cbd5e1 !important;
+    padding: 7pt 0 0 !important;
+    margin-top: 10pt !important;
+    font-size: 7.8pt !important;
+    color: #475569 !important;
+  }
+
+  a {
+    color: #0369a1 !important;
+  }
+}

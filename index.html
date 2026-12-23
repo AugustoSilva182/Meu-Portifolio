@@ -1,266 +1,368 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Augusto Silva | Infraestrutura, VoIP & Automação</title>
-  <meta name="description" content="Portfólio profissional de Luiz Augusto Correia da Silva — Especialista em Comunicações Unificadas (VoIP), Infraestrutura de Redes, Cloud & Segurança da Informação e Automação Inteligente com IA." />
+  <title data-i18n="meta.title">Augusto Silva | Infraestrutura, VoIP &amp; Automação</title>
+  <meta name="description" content="Portfólio profissional de Luiz Augusto Correia da Silva — Especialista em Comunicações Unificadas (VoIP), Infraestrutura de Redes, Cloud &amp; Segurança da Informação e Automação Inteligente com IA." />
   <meta name="author" content="Luiz Augusto Correia da Silva" />
-  <meta property="og:title" content="Luiz Augusto Correia da Silva | Infraestrutura, VoIP & Automação" />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="canonical" href="https://augustosilva182.github.io/Meu-Portifolio/" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='%230f172a' stroke='%2338bdf8' stroke-width='4'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-size='28' font-weight='700' fill='%2338bdf8'%3ELA%3C/text%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Luiz Augusto Correia da Silva | Infraestrutura, VoIP &amp; Automação" />
   <meta property="og:description" content="15+ anos de experiência em TI: 3CX, Yeastar, Fortinet, Azure, Python, n8n e IA." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://augustosilva182.github.io/Meu-Portifolio/" />
   <meta property="og:locale" content="pt_BR" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='%230f172a' stroke='%2338bdf8' stroke-width='4'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-size='28' font-weight='700' fill='%2338bdf8'%3ELA%3C/text%3E%3C/svg%3E" />
-  <style>
-    :root {
-      --bg: #0f172a;
-      --surface: #1e293b;
-      --border: #334155;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-soft: rgba(56, 189, 248, 0.12);
-    }
+  <meta property="og:site_name" content="Augusto Silva — Portfólio" />
+  <meta property="og:image" content="https://augustosilva182.github.io/Meu-Portifolio/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Luiz Augusto Correia da Silva — Infraestrutura, VoIP &amp; Automação" />
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Luiz Augusto Correia da Silva | Infraestrutura, VoIP &amp; Automação" />
+  <meta name="twitter:description" content="15+ anos de experiência em TI: 3CX, Yeastar, Fortinet, Azure, Python, n8n e IA." />
+  <meta name="twitter:image" content="https://augustosilva182.github.io/Meu-Portifolio/assets/og-image.png" />
 
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      padding: 2rem 1rem 4rem;
-    }
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
 
-    .container {
-      max-width: 960px;
-      margin: 0 auto;
-    }
+  <!-- Anti-FOUC theme bootstrap -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('portfolio-theme');
+        var theme = saved === 'light' || saved === 'dark'
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.dataset.theme = theme;
+        var metaTheme = document.querySelector('meta[name="theme-color"]');
+        if (metaTheme) {
+          metaTheme.setAttribute('content', theme === 'light' ? '#f8fafc' : '#0b1220');
+        }
+      } catch (e) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    })();
+  </script>
 
-    header {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 2rem;
-      margin-bottom: 2.5rem;
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Luiz Augusto Correia da Silva",
+      "alternateName": "Augusto Silva",
+      "jobTitle": "Especialista em Comunicações Unificadas (VoIP), Infraestrutura de Redes, Cloud & Segurança da Informação e Automação Inteligente com IA",
+      "url": "https://augustosilva182.github.io/Meu-Portifolio/",
+      "email": "mailto:contatoacs@gmail.com",
+      "image": "https://augustosilva182.github.io/Meu-Portifolio/assets/og-image.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Rio de Janeiro",
+        "addressRegion": "RJ",
+        "addressCountry": "BR"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/augusto-silva-95628145",
+        "https://github.com/AugustoSilva182"
+      ],
+      "knowsAbout": [
+        "3CX",
+        "VoIP",
+        "Yeastar",
+        "Fortinet",
+        "MikroTik",
+        "Azure",
+        "Debian Linux",
+        "Wazuh SIEM",
+        "Zabbix",
+        "Docker",
+        "Python",
+        "Node.js",
+        "n8n",
+        "IA"
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "3CX Certified Engineer V20 (Basic, Intermediate e Advanced)"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Yeastar Certified Technician (YSCT)"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Yeastar Certified Cloud Associate (YCCA)"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Fortinet NSE 1, NSE 2 e NSE 3"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Microsoft Intune Fundamentals"
+        }
+      ]
     }
+  </script>
 
-    .badge {
-      display: inline-block;
-      background: var(--accent-soft);
-      color: var(--accent);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      font-size: 0.85rem;
-      font-weight: 600;
-      padding: 0.25rem 0.75rem;
-      border-radius: 999px;
-      margin-bottom: 1rem;
-    }
+  <!-- Styles -->
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="stylesheet" href="./css/print.css" media="print" />
 
-    h1 {
-      font-size: clamp(2rem, 4vw, 2.75rem);
-      letter-spacing: -0.02em;
-      margin-bottom: 0.5rem;
-    }
-
-    .subtitle {
-      font-size: 1.15rem;
-      color: var(--muted);
-      max-width: 720px;
-    }
-
-    .contact-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin-top: 1.5rem;
-    }
-
-    .btn {
-      display: inline-block;
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 600;
-      padding: 0.55rem 1.1rem;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      color: var(--text);
-      background: var(--surface);
-      transition: border-color 0.2s, transform 0.2s;
-    }
-
-    .btn:hover {
-      border-color: var(--accent);
-      transform: translateY(-1px);
-    }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #0f172a;
-      border-color: var(--accent);
-    }
-
-    section {
-      margin-bottom: 2.75rem;
-    }
-
-    h2 {
-      font-size: 1.4rem;
-      margin-bottom: 1.1rem;
-      color: var(--text);
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    h2::before {
-      content: "";
-      display: inline-block;
-      width: 4px;
-      height: 1.2rem;
-      background: var(--accent);
-      border-radius: 2px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1rem;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.25rem;
-    }
-
-    .card h3 {
-      font-size: 1.05rem;
-      margin-bottom: 0.5rem;
-      color: var(--accent);
-    }
-
-    .card p, .card li {
-      font-size: 0.94rem;
-      color: var(--muted);
-    }
-
-    .card ul {
-      padding-left: 1.1rem;
-      margin-top: 0.4rem;
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-      margin-top: 0.75rem;
-    }
-
-    .tag {
-      font-size: 0.8rem;
-      background: rgba(15, 23, 42, 0.7);
-      border: 1px solid var(--border);
-      color: #e2e8f0;
-      padding: 0.25rem 0.6rem;
-      border-radius: 6px;
-    }
-
-    .timeline-item {
-      border-left: 2px solid var(--border);
-      padding-left: 1.25rem;
-      margin-bottom: 1.25rem;
-      position: relative;
-    }
-
-    .timeline-item::before {
-      content: "";
-      position: absolute;
-      left: -6px;
-      top: 6px;
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--accent);
-    }
-
-    .timeline-date {
-      font-size: 0.82rem;
-      color: var(--accent);
-      font-weight: 600;
-    }
-
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-      border-top: 1px solid var(--border);
-      padding-top: 1.5rem;
-      margin-top: 3rem;
-    }
-  </style>
+  <!-- Scripts -->
+  <script src="./js/i18n.js" defer></script>
+  <script src="./js/projects-data.js" defer></script>
+  <script src="./js/ui.js" defer></script>
+  <script src="./js/features.js" defer></script>
+  <script src="./js/contact.js" defer></script>
+  <script src="./js/main.js" defer></script>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <span class="badge">Rio de Janeiro, RJ • 15+ anos de experiência em TI</span>
+  <a class="skip-link" href="#main-content" data-i18n="skip.content">Ir para o conteúdo principal</a>
+  <div id="reading-progress" aria-hidden="true"></div>
+
+  <nav id="navbar" class="navbar" aria-label="Navegação principal">
+    <div class="container nav-inner">
+      <a href="#topo" class="nav-brand">
+        <span class="brand-mark">LA</span>
+        <span class="brand-text">Augusto Silva</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#certificacoes" class="nav-link" data-i18n="nav.certificacoes">Certificações</a>
+        <a href="#competencias" class="nav-link" data-i18n="nav.competencias">Competências</a>
+        <a href="#projetos" class="nav-link" data-i18n="nav.projetos">Projetos</a>
+        <a href="#repositorios" class="nav-link" data-i18n="nav.repositorios">Repositórios</a>
+        <a href="#trajetoria" class="nav-link" data-i18n="nav.trajetoria">Trajetória</a>
+        <a href="#contato" class="nav-link" data-i18n="nav.contato">Contato</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" id="terminal-open-btn" class="icon-btn terminal-btn" data-i18n-aria="nav.terminalAria" aria-label="Abrir terminal interativo">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="4 17 10 11 4 5"></polyline>
+            <line x1="12" y1="19" x2="20" y2="19"></line>
+          </svg>
+          <kbd>Ctrl+K</kbd>
+        </button>
+
+        <button type="button" id="lang-toggle" class="icon-btn lang-btn" data-i18n-aria="nav.langAria" aria-label="Alternar idioma">
+          <span>PT</span>
+        </button>
+
+        <button type="button" id="theme-toggle" class="icon-btn theme-btn" data-i18n-aria="nav.themeAria" aria-label="Alternar tema claro/escuro" aria-pressed="false">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="print-cv-btn" class="icon-btn print-btn" data-print-cv data-i18n-aria="nav.printCv" aria-label="Imprimir ou salvar CV em PDF">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path>
+            <rect x="6" y="14" width="12" height="8" rx="1"></rect>
+          </svg>
+        </button>
+
+        <button type="button" id="mobile-menu-btn" class="icon-btn mobile-menu-btn" data-i18n-aria="nav.menuAria" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+          </svg>
+          <svg class="icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <a href="#certificacoes" class="nav-link" data-i18n="nav.certificacoes">Certificações</a>
+      <a href="#competencias" class="nav-link" data-i18n="nav.competencias">Competências</a>
+      <a href="#projetos" class="nav-link" data-i18n="nav.projetos">Projetos</a>
+      <a href="#repositorios" class="nav-link" data-i18n="nav.repositorios">Repositórios</a>
+      <a href="#trajetoria" class="nav-link" data-i18n="nav.trajetoria">Trajetória</a>
+      <a href="#contato" class="nav-link" data-i18n="nav.contato">Contato</a>
+      <button type="button" class="btn btn-sm mobile-menu-print" data-print-cv>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+          <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path>
+          <rect x="6" y="14" width="12" height="8" rx="1"></rect>
+        </svg>
+        <span data-i18n="nav.printCv">Imprimir ou salvar CV em PDF</span>
+      </button>
+    </div>
+  </nav>
+
+  <header id="topo" class="hero">
+    <canvas id="network-canvas" aria-hidden="true"></canvas>
+    <div class="container hero-inner">
+      <span class="badge" data-i18n="hero.badge">Rio de Janeiro, RJ • 15+ anos de experiência em TI</span>
       <h1>Luiz Augusto Correia da Silva</h1>
       <p class="subtitle">
-        Especialista em Comunicações Unificadas (VoIP), Infraestrutura de Redes, Cloud & Segurança da Informação e Automação Inteligente com IA.
+        <span class="subtitle-prefix" data-i18n="hero.subtitlePrefix">Especialista em </span>
+        <span id="typing-text" class="typing-text" aria-hidden="true">Comunicações Unificadas (VoIP &amp; 3CX)</span>
+        <span class="typing-cursor" aria-hidden="true"></span>
+        <span class="sr-only" data-i18n="hero.subtitleStatic">Comunicações Unificadas (VoIP), Infraestrutura de Redes, Cloud &amp; Segurança da Informação e Automação Inteligente com IA.</span>
       </p>
-      <div class="contact-links">
-        <a class="btn btn-primary" href="mailto:contatoacs@gmail.com">Entrar em contato</a>
-        <a class="btn" href="https://www.linkedin.com/in/augusto-silva-95628145" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="btn" href="https://github.com/AugustoSilva182" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </div>
-    </header>
 
-    <main>
-    <section>
-      <h2>Certificações & Formação</h2>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="#contato">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+          <span data-i18n="hero.ctaContact">Entrar em contato</span>
+        </a>
+
+        <button type="button" id="copy-email-btn" class="btn" data-copy-email="contatoacs@gmail.com">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+          </svg>
+          <span data-i18n="hero.ctaCopyEmail">Copiar e-mail</span>
+        </button>
+
+        <a class="btn" href="https://www.linkedin.com/in/augusto-silva-95628145" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect width="4" height="12" x="2" y="9"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+
+        <a class="btn" href="https://github.com/AugustoSilva182" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+            <path d="M9 18c-4.51 2-5-2-7-2"></path>
+          </svg>
+          <span>GitHub</span>
+        </a>
+
+        <button type="button" id="hero-print-cv-btn" class="btn" data-print-cv>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path>
+            <rect x="6" y="14" width="12" height="8" rx="1"></rect>
+          </svg>
+          <span data-i18n="hero.ctaPrintCv">Exportar / Imprimir CV</span>
+        </button>
+      </div>
+
+      <p class="print-contact-info">contatoacs@gmail.com • linkedin.com/in/augusto-silva-95628145 • github.com/AugustoSilva182 • augustosilva182.github.io/Meu-Portifolio/</p>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <!-- Certificações & Formação -->
+    <section id="certificacoes" class="section" aria-labelledby="cert-heading">
+      <div class="section-header">
+        <h2 id="cert-heading">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="6"></circle>
+            <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+          </svg>
+          <span data-i18n="cert.title">Certificações &amp; Formação</span>
+        </h2>
+      </div>
+
       <div class="grid">
-        <div class="card">
-          <h3>Telefonia & Comunicações Unificadas</h3>
+        <article class="card reveal">
+          <h3 data-i18n="cert.voipTitle">Telefonia &amp; Comunicações Unificadas</h3>
           <ul>
-            <li><strong>3CX Certified Engineer V20</strong> (Basic, Intermediate e Advanced)</li>
-            <li><strong>Yeastar Certified Technician (YSCT)</strong></li>
-            <li><strong>Yeastar Certified Cloud Associate (YCCA)</strong></li>
+            <li data-i18n-html="cert.voipItem1"><strong>3CX Certified Engineer V20</strong> (Basic, Intermediate e Advanced)</li>
+            <li data-i18n-html="cert.voipItem2"><strong>Yeastar Certified Technician (YSCT)</strong></li>
+            <li data-i18n-html="cert.voipItem3"><strong>Yeastar Certified Cloud Associate (YCCA)</strong></li>
           </ul>
-        </div>
-        <div class="card">
-          <h3>Segurança, Cloud & Redes</h3>
+        </article>
+
+        <article class="card reveal">
+          <h3 data-i18n="cert.secTitle">Segurança, Cloud &amp; Redes</h3>
           <ul>
-            <li><strong>Fortinet NSE 1, NSE 2 e NSE 3</strong></li>
-            <li><strong>Microsoft Intune Fundamentals</strong></li>
-            <li><strong>Cisco NetAcad</strong> — Intro to Cybersecurity & Network Security</li>
+            <li data-i18n-html="cert.secItem1"><strong>Fortinet NSE 1, NSE 2 e NSE 3</strong></li>
+            <li data-i18n-html="cert.secItem2"><strong>Microsoft Intune Fundamentals</strong></li>
+            <li data-i18n-html="cert.secItem3"><strong>Cisco NetAcad</strong> — Intro to Cybersecurity &amp; Network Security</li>
           </ul>
-        </div>
-        <div class="card">
-          <h3>Formação Acadêmica</h3>
+        </article>
+
+        <article class="card reveal">
+          <h3 data-i18n="cert.eduTitle">Formação Acadêmica</h3>
           <ul>
-            <li><strong>Análise e Desenvolvimento de Sistemas (foco em DevOps)</strong> — Anhanguera Educacional (previsão: Abril/2027)</li>
-            <li>Estudos contínuos para certificação <strong>Cisco CCNA (200-301)</strong></li>
+            <li data-i18n-html="cert.eduItem1"><strong>Análise e Desenvolvimento de Sistemas (foco em DevOps)</strong> — Anhanguera Educacional (previsão: Abril/2027)</li>
+            <li data-i18n-html="cert.eduItem2">Estudos contínuos para certificação <strong>Cisco CCNA (200-301)</strong></li>
           </ul>
-        </div>
+        </article>
       </div>
     </section>
 
-    <section>
-      <h2>Competências Técnicas</h2>
+    <!-- Competências Técnicas -->
+    <section id="competencias" class="section" aria-labelledby="skills-heading">
+      <div class="section-header">
+        <h2 id="skills-heading">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+            <rect x="9" y="9" width="6" height="6"></rect>
+            <path d="M15 2v2"></path>
+            <path d="M15 20v2"></path>
+            <path d="M2 15h2"></path>
+            <path d="M2 9h2"></path>
+            <path d="M20 15h2"></path>
+            <path d="M20 9h2"></path>
+            <path d="M9 2v2"></path>
+            <path d="M9 20v2"></path>
+          </svg>
+          <span data-i18n="skills.title">Competências Técnicas</span>
+        </h2>
+
+        <div id="competencias-filters" class="filter-bar" role="group" aria-label="Filtrar competências">
+          <button type="button" class="filter-pill" data-filter="all" aria-pressed="true" data-i18n="filter.all">Todos</button>
+          <button type="button" class="filter-pill" data-filter="voip" aria-pressed="false" data-i18n="filter.voip">VoIP</button>
+          <button type="button" class="filter-pill" data-filter="redes" aria-pressed="false" data-i18n="filter.redes">Redes &amp; Segurança</button>
+          <button type="button" class="filter-pill" data-filter="cloud" aria-pressed="false" data-i18n="filter.cloud">Cloud &amp; Linux</button>
+          <button type="button" class="filter-pill" data-filter="automacao" aria-pressed="false" data-i18n="filter.automacao">Automação &amp; IA</button>
+        </div>
+      </div>
+
       <div class="grid">
-        <div class="card">
-          <h3>VoIP & Telecom Enterprise</h3>
+        <article class="card reveal" data-category="voip">
+          <h3 data-i18n="skills.voipTitle">VoIP &amp; Telecom Enterprise</h3>
           <div class="tags">
             <span class="tag">3CX (V18 / V20)</span>
             <span class="tag">Call Flow Designer</span>
             <span class="tag">Debian SBC</span>
-            <span class="tag">Yeastar P & S-Series</span>
+            <span class="tag">Yeastar P &amp; S-Series</span>
             <span class="tag">Khomp (KAP 302/320)</span>
             <span class="tag">Intelbras VoIP / Acesso</span>
           </div>
-        </div>
-        <div class="card">
-          <h3>Redes, Segurança & Monitoramento</h3>
+        </article>
+
+        <article class="card reveal" data-category="redes">
+          <h3 data-i18n="skills.netTitle">Redes, Segurança &amp; Monitoramento</h3>
           <div class="tags">
             <span class="tag">FortiGate</span>
             <span class="tag">MikroTik</span>
@@ -270,9 +372,10 @@
             <span class="tag">Zabbix</span>
             <span class="tag">Wireshark / Nmap</span>
           </div>
-        </div>
-        <div class="card">
-          <h3>Sistemas, Cloud & Containers</h3>
+        </article>
+
+        <article class="card reveal" data-category="cloud">
+          <h3 data-i18n="skills.cloudTitle">Sistemas, Cloud &amp; Containers</h3>
           <div class="tags">
             <span class="tag">Debian 12</span>
             <span class="tag">Windows Server</span>
@@ -281,9 +384,10 @@
             <span class="tag">Hyper-V</span>
             <span class="tag">Docker</span>
           </div>
-        </div>
-        <div class="card">
-          <h3>Automação, IA & Desenvolvimento</h3>
+        </article>
+
+        <article class="card reveal" data-category="automacao">
+          <h3 data-i18n="skills.autoTitle">Automação, IA &amp; Desenvolvimento</h3>
           <div class="tags">
             <span class="tag">Python (Playwright)</span>
             <span class="tag">Node.js / Express</span>
@@ -293,61 +397,309 @@
             <span class="tag">Blip</span>
             <span class="tag">ManyChat</span>
           </div>
-        </div>
+        </article>
       </div>
+      <p class="filter-empty" hidden data-i18n="filter.empty">Nenhum item encontrado para esta categoria.</p>
     </section>
 
-    <section>
-      <h2>Projetos & Entregas de Destaque</h2>
+    <!-- Projetos & Entregas de Destaque -->
+    <section id="projetos" class="section" aria-labelledby="projects-heading">
+      <div class="section-header">
+        <h2 id="projects-heading">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 17 12 22 22 17"></polyline>
+            <polyline points="2 12 12 17 22 12"></polyline>
+          </svg>
+          <span data-i18n="projects.title">Projetos &amp; Entregas de Destaque</span>
+        </h2>
+
+        <div id="projetos-filters" class="filter-bar" role="group" aria-label="Filtrar projetos">
+          <button type="button" class="filter-pill" data-filter="all" aria-pressed="true" data-i18n="filter.all">Todos</button>
+          <button type="button" class="filter-pill" data-filter="voip" aria-pressed="false" data-i18n="filter.voip">VoIP</button>
+          <button type="button" class="filter-pill" data-filter="redes" aria-pressed="false" data-i18n="filter.redes">Redes &amp; Segurança</button>
+          <button type="button" class="filter-pill" data-filter="cloud" aria-pressed="false" data-i18n="filter.cloud">Cloud &amp; Linux</button>
+          <button type="button" class="filter-pill" data-filter="automacao" aria-pressed="false" data-i18n="filter.automacao">Automação &amp; IA</button>
+        </div>
+      </div>
+
       <div class="grid">
-        <div class="card">
-          <h3>Telefonia Enterprise (Club Med & Colégios Salta)</h3>
-          <p>Liderança técnica em implantações ponta a ponta de telefonia IP 3CX para redes de resorts (Trancoso, Rio das Pedras e Lake Paradise) e instituições de ensino.</p>
+        <article class="card project-card reveal" data-category="voip cloud">
+          <h3 data-i18n="projects.p1Title">Telefonia Enterprise (Club Med &amp; Colégios Salta)</h3>
+          <p data-i18n="projects.p1Desc">Liderança técnica em implantações ponta a ponta de telefonia IP 3CX para redes de resorts (Trancoso, Rio das Pedras e Lake Paradise) e instituições de ensino.</p>
+          <div class="project-card-footer">
+            <button type="button" class="btn btn-sm btn-outline project-details-btn" data-project="telefonia">
+              <span data-i18n="projects.detailsBtn">Ver detalhes</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="card project-card reveal" data-category="automacao">
+          <h3 data-i18n="projects.p2Title">Contato Inteligente &amp; IA (Blip / Make / n8n)</h3>
+          <p data-i18n="projects.p2Desc">Construção e refinamento de agentes conversacionais (como o assistente MIA na Múltipla TI) e fluxos de triagem automática via WhatsApp para clínicas e empresas.</p>
+          <div class="project-card-footer">
+            <button type="button" class="btn btn-sm btn-outline project-details-btn" data-project="ia-contato">
+              <span data-i18n="projects.detailsBtn">Ver detalhes</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="card project-card reveal" data-category="voip automacao">
+          <h3 data-i18n="projects.p3Title">Dashboard de Gestão 3CX</h3>
+          <p data-i18n-html="projects.p3Desc">Desenvolvimento de painel web (Node.js, Express, HTML5/React) com isolamento de credenciais via <code>.env</code> para automatizar logins e administração de instâncias 3CX.</p>
+          <div class="project-card-footer">
+            <button type="button" class="btn btn-sm btn-outline project-details-btn" data-project="dashboard-3cx">
+              <span data-i18n="projects.detailsBtn">Ver detalhes</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="card project-card reveal" data-category="redes cloud">
+          <h3 data-i18n="projects.p4Title">Laboratório de Segurança (FortiGate 60D)</h3>
+          <p data-i18n="projects.p4Desc">Ambiente prático de rotas estáticas, políticas de firewall, monitoramento e resolução de conflitos de sub-rede WAN/LAN integrado a ferramentas de segurança.</p>
+          <div class="project-card-footer">
+            <button type="button" class="btn btn-sm btn-outline project-details-btn" data-project="lab-fortigate">
+              <span data-i18n="projects.detailsBtn">Ver detalhes</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" hidden data-i18n="filter.empty">Nenhum item encontrado para esta categoria.</p>
+    </section>
+
+    <!-- Repositórios no GitHub -->
+    <section id="repositorios" class="section" aria-labelledby="repos-heading">
+      <div class="section-header">
+        <h2 id="repos-heading">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="6" y1="3" x2="6" y2="15"></line>
+            <circle cx="18" cy="6" r="3"></circle>
+            <circle cx="6" cy="18" r="3"></circle>
+            <path d="M18 9a9 9 0 0 1-9 9"></path>
+          </svg>
+          <span data-i18n="repos.title">Repositórios no GitHub</span>
+        </h2>
+        <p class="section-subtitle" data-i18n="repos.subtitle">Projetos públicos e códigos atualizados diretamente da API do GitHub.</p>
+      </div>
+
+      <div id="github-status" class="sr-only" role="status" aria-live="polite" data-i18n="repos.loading">Carregando repositórios...</div>
+      <div id="github-repos-grid" class="grid repos-grid">
+        <article class="card repo-skeleton" aria-hidden="true">
+          <div class="skeleton-line skeleton-title"></div>
+          <div class="skeleton-line"></div>
+          <div class="skeleton-line skeleton-short"></div>
+        </article>
+        <article class="card repo-skeleton" aria-hidden="true">
+          <div class="skeleton-line skeleton-title"></div>
+          <div class="skeleton-line"></div>
+          <div class="skeleton-line skeleton-short"></div>
+        </article>
+        <article class="card repo-skeleton" aria-hidden="true">
+          <div class="skeleton-line skeleton-title"></div>
+          <div class="skeleton-line"></div>
+          <div class="skeleton-line skeleton-short"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Trajetória Profissional -->
+    <section id="trajetoria" class="section" aria-labelledby="timeline-heading">
+      <div class="section-header">
+        <h2 id="timeline-heading">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect>
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+          </svg>
+          <span data-i18n="timeline.title">Trajetória Profissional</span>
+        </h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-date" data-i18n="timeline.t1Date">2020 – Atual • Múltipla TI</div>
+          <h3 data-i18n="timeline.t1Role">Especialista em Comunicações Unificadas, Infraestrutura &amp; Automação</h3>
+          <p data-i18n="timeline.t1Desc">Atuação técnica avançada em 3CX, VoIP, infraestrutura cloud/on-premise, estabilidade de ambientes críticos e otimização de fluxos operacionais com automação.</p>
         </div>
-        <div class="card">
-          <h3>Contato Inteligente & IA (Blip / Make / n8n)</h3>
-          <p>Construção e refinamento de agentes conversacionais (como o assistente MIA na Múltipla TI) e fluxos de triagem automática via WhatsApp para clínicas e empresas.</p>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-date" data-i18n="timeline.t2Date">2010 – 2020 • Múltipla TI</div>
+          <h3 data-i18n="timeline.t2Role">Suporte Técnico, Microsoft &amp; Servidores de Backup</h3>
+          <p data-i18n="timeline.t2Desc">Evolução de Suporte de Campo (2010–2013) para Analista Microsoft e Administrador de Backup (2013–2015) e Analista de Suporte (2015–2020).</p>
         </div>
-        <div class="card">
-          <h3>Dashboard de Gestão 3CX</h3>
-          <p>Desenvolvimento de painel web (Node.js, Express, HTML5/React) com isolamento de credenciais via <code>.env</code> para automatizar logins e administração de instâncias 3CX.</p>
-        </div>
-        <div class="card">
-          <h3>Laboratório de Segurança (FortiGate 60D)</h3>
-          <p>Ambiente prático de rotas estáticas, políticas de firewall, monitoramento e resolução de conflitos de sub-rede WAN/LAN integrado a ferramentas de segurança.</p>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-date" data-i18n="timeline.t3Date">2011 – 2013 • Affero</div>
+          <h3 data-i18n="timeline.t3Role">Técnico de Suporte Júnior</h3>
+          <p data-i18n="timeline.t3Desc">Administração de Windows 7, Active Directory (Windows Server 2003/2008), contas Exchange e servidores de impressão.</p>
         </div>
       </div>
     </section>
 
-    <section>
-      <h2>Trajetória Profissional</h2>
-      <div class="timeline-item">
-        <div class="timeline-date">2020 – Atual • Múltipla TI</div>
-        <h3>Especialista em Comunicações Unificadas, Infraestrutura & Automação</h3>
-        <p style="color: var(--muted); font-size: 0.94rem;">
-          Atuação técnica avançada em 3CX, VoIP, infraestrutura cloud/on-premise, estabilidade de ambientes críticos e otimização de fluxos operacionais com automação.
-        </p>
+    <!-- Contato -->
+    <section id="contato" class="section" aria-labelledby="contact-heading">
+      <div class="section-header">
+        <h2 id="contact-heading">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+          <span data-i18n="contact.title">Vamos Conversar</span>
+        </h2>
+        <p class="section-subtitle" data-i18n="contact.subtitle">Disponível para projetos de infraestrutura, telefonia IP, automação com IA e consultoria técnica.</p>
       </div>
-      <div class="timeline-item">
-        <div class="timeline-date">2010 – 2020 • Múltipla TI</div>
-        <h3>Suporte Técnico, Microsoft & Servidores de Backup</h3>
-        <p style="color: var(--muted); font-size: 0.94rem;">
-          Evolução de Suporte de Campo (2010–2013) para Analista Microsoft e Administrador de Backup (2013–2015) e Analista de Suporte (2015–2020).
-        </p>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-date">2011 – 2013 • Affero</div>
-        <h3>Técnico de Suporte Júnior</h3>
-        <p style="color: var(--muted); font-size: 0.94rem;">
-          Administração de Windows 7, Active Directory (Windows Server 2003/2008), contas Exchange e servidores de impressão.
-        </p>
+
+      <div class="contact-layout">
+        <article class="card contact-info-card reveal">
+          <h3 data-i18n="contact.directTitle">Contato Direto</h3>
+          <p data-i18n="contact.directDesc">Prefere falar diretamente por e-mail ou redes? Estou sempre aberto a boas conexões e desafios técnicos.</p>
+          <span class="badge availability-badge" data-i18n="contact.availability">Disponível para projetos</span>
+
+          <ul class="contact-meta-list">
+            <li>
+              <span class="contact-meta-label" data-i18n="contact.emailLabel">E-mail</span>
+              <div class="contact-email-row">
+                <a href="mailto:contatoacs@gmail.com">contatoacs@gmail.com</a>
+                <button type="button" class="btn btn-sm btn-outline" data-copy-email="contatoacs@gmail.com" aria-label="Copiar e-mail">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                  </svg>
+                  <span data-i18n="hero.ctaCopyEmail">Copiar e-mail</span>
+                </button>
+              </div>
+            </li>
+            <li>
+              <span class="contact-meta-label" data-i18n="contact.locationLabel">Localização</span>
+              <span data-i18n="contact.locationValue">Rio de Janeiro, RJ — Brasil</span>
+            </li>
+          </ul>
+
+          <a class="btn" href="mailto:contatoacs@gmail.com">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span data-i18n="contact.directMailto">Abrir no cliente de e-mail</span>
+          </a>
+        </article>
+
+        <article class="card contact-form-card reveal">
+          <h3 data-i18n="contact.formTitle">Envie uma mensagem</h3>
+          <form id="contact-form" novalidate>
+            <div class="hp-field" aria-hidden="true">
+              <label for="contact-hp">Website</label>
+              <input type="text" id="contact-hp" name="website" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-name" data-i18n="contact.nameLabel">Nome</label>
+              <input type="text" id="contact-name" name="name" required autocomplete="name" data-i18n-placeholder="contact.namePlaceholder" placeholder="Seu nome completo" />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email" data-i18n="contact.emailInputLabel">E-mail</label>
+              <input type="email" id="contact-email" name="email" required autocomplete="email" data-i18n-placeholder="contact.emailPlaceholder" placeholder="voce@empresa.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject" data-i18n="contact.subjectLabel">Assunto</label>
+              <input type="text" id="contact-subject" name="subject" data-i18n-placeholder="contact.subjectPlaceholder" placeholder="Projeto, consultoria ou dúvida" />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" data-i18n="contact.messageLabel">Mensagem</label>
+              <textarea id="contact-message" name="message" rows="4" required minlength="10" data-i18n-placeholder="contact.messagePlaceholder" placeholder="Conte um pouco sobre o seu projeto ou necessidade..."></textarea>
+            </div>
+
+            <button type="submit" id="contact-submit" class="btn btn-primary btn-block">
+              <span data-i18n="contact.submitBtn">Enviar mensagem</span>
+            </button>
+
+            <div id="contact-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </article>
       </div>
     </section>
-    </main>
+  </main>
 
-    <footer>
-      <p>© 2026 Luiz Augusto Correia da Silva • Hospedado via GitHub Pages</p>
-    </footer>
-  </div>
+  <footer class="site-footer container">
+    <p data-i18n="footer.text">© 2026 Luiz Augusto Correia da Silva • Hospedado via GitHub Pages</p>
+  </footer>
+
+  <!-- Modal de detalhes de projeto -->
+  <dialog id="project-modal" class="modal project-modal" aria-labelledby="project-modal-title">
+    <div class="modal-header">
+      <div class="modal-heading-group">
+        <span id="project-modal-category" class="badge"></span>
+        <h2 id="project-modal-title"></h2>
+      </div>
+      <button type="button" id="project-modal-close" class="icon-btn modal-close" data-i18n-aria="modal.closeAria" aria-label="Fechar modal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="project-modal-body" class="modal-body"></div>
+  </dialog>
+
+  <!-- Terminal Interativo -->
+  <dialog id="terminal-modal" class="modal terminal-modal" aria-labelledby="terminal-title">
+    <div class="modal-header terminal-header">
+      <div class="terminal-title-group">
+        <span class="terminal-dots" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+        <h2 id="terminal-title" data-i18n="terminal.title">augusto@portfolio:~</h2>
+      </div>
+      <button type="button" id="terminal-close" class="icon-btn modal-close" data-i18n-aria="terminal.closeAria" aria-label="Fechar terminal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <p class="terminal-hint" data-i18n="terminal.hint">Digite um comando ou clique em uma sugestão. Use ↑/↓ para histórico e Esc para sair.</p>
+
+    <div class="terminal-chips">
+      <button type="button" class="terminal-chip" data-cmd="help">help</button>
+      <button type="button" class="terminal-chip" data-cmd="whoami">whoami</button>
+      <button type="button" class="terminal-chip" data-cmd="skills">skills</button>
+      <button type="button" class="terminal-chip" data-cmd="certificacoes">certificacoes</button>
+      <button type="button" class="terminal-chip" data-cmd="projetos">projetos</button>
+      <button type="button" class="terminal-chip" data-cmd="contato">contato</button>
+      <button type="button" class="terminal-chip" data-cmd="theme">theme</button>
+      <button type="button" class="terminal-chip" data-cmd="lang">lang</button>
+      <button type="button" class="terminal-chip" data-cmd="clear">clear</button>
+    </div>
+
+    <div id="terminal-output" class="terminal-output" role="log" aria-live="polite"></div>
+
+    <form id="terminal-form" class="terminal-form" autocomplete="off">
+      <span class="terminal-prompt" aria-hidden="true">guest@augusto:~$</span>
+      <input type="text" id="terminal-input" class="terminal-input" data-i18n-placeholder="terminal.placeholder" placeholder="help, whoami, skills..." spellcheck="false" autocomplete="off" aria-label="Comando do terminal" />
+    </form>
+  </dialog>
+
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
 </body>
 </html>

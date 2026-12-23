@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://augustosilva182.github.io/Meu-Portifolio/sitemap.xml
